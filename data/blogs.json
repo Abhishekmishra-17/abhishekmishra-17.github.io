@@ -93,7 +93,7 @@
 	},
 	{
 		"title": "FastAPI on AWS Lambda vs Plain Lambda: The Hidden Costs Nobody Tells You",
-		"description": "Putting FastAPI on AWS Lambda isn't wrong. Still, it isn't free either: you trade a thin, single-purpose function for a full web framework Lambda was never designed to host, and you pay in cold-start time, memory, and subtle runtime behaviors that surprise even experienced engineers......",
+		"description": "Putting FastAPI on AWS Lambda isn't wrong. Still, it isn't free either: you trade a thin, single-purpose function for a full web framework Lambda was never designed to host, and you pay in cold-start time, memory, and subtle runtime behaviors that surprise even experienced engineers...",
 		"tags": [
 			"Fastapi",
 			"Serverless",
@@ -104,5 +104,33 @@
 		"date": "21 November 2026",
 		"image": "images/blogs/fastapi.png",
 		"link": "https://medium.com/@mishraabhi8924/fastapi-on-aws-lambda-vs-plain-lambda-the-hidden-costs-nobody-tells-you-24b8a7abec4f?sharedUserId=mishraabhi8924"
+	},
+	{
+		"title": "One API, Two Cognito User Pools: Who Gets In, and Where?",
+		"description": "Every way to secure an AWS API Gateway endpoint for multiple Cognito user pools, with per-client and per-endpoint access control. Pros, cons, and a recommendation...",
+		"tags": [
+			"AWS",
+			"API",
+			"Microservices",
+			"Cloud Security",
+			"Serverless"
+		],
+		"date": "21 November 2026",
+		"image": "images/blogs/thumbnail-1400x788-2x--1-.png",
+		"link": "https://medium.com/@mishraabhi8924/one-api-two-cognito-user-pools-who-gets-in-and-where-313fabc03a04?sharedUserId=mishraabhi8924"
+	},
+	{
+		"title": "5 Times AI Got Business Wrong, and What We Can Learn",
+		"description": "AI can write a polished email, summarise a 50-page report, and generate code in seconds. Yet when companies hand it real business decisions, it often fails in ways that cost real money...",
+		"tags": [
+			"Artificial Intelligence",
+			"Technology",
+			"Startup",
+			"Business",
+			"Machine Learning"
+		],
+		"date": "21 November 2026",
+		"image": "images/blogs/medium-cover-1400x788-2x.png",
+		"link": "https://medium.com/@mishraabhi8924/5-times-ai-got-business-wrong-and-what-we-can-learn-fcc039c413b5?sharedUserId=mishraabhi8924"
 	}
 ]
