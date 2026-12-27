@@ -89,5 +89,12 @@
 		"image": "images/webDesign/screenshot-2026-09-27-141407.png",
 		"link": "https://www.anayagreens.in/",
 		"repo": "https://github.com/Abhishekmishra-17/anaya_green_latest"
+	},
+	{
+		"category": "web-design",
+		"title": "Web Design",
+		"image": "images/webDesign/screenshot-2026-12-27-183705.png",
+		"link": "https://pymastery-production.up.railway.app/",
+		"repo": "https://github.com/Abhishekmishra-17/pymastery"
 	}
 ]
